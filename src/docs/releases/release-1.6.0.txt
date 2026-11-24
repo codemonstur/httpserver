@@ -1,0 +1,9 @@
+1.6.0
+
+Added WebSocket support, including WebSocketHandler, frame handling and WebSocketException
+Added Brotli response compression
+Added chunked transfer encoding support
+Added keep-alive timeout, worker thread configuration and connection state helpers
+Added response header helpers, streaming body helpers and awaitClientDisconnect
+Added MalformedInput and NotImplemented errors
+Improved NIO connection handling and request dispatch performance
